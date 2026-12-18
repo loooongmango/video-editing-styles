@@ -14,6 +14,7 @@
 | --- | --- | --- |
 | 网球双打比赛或练习 | [热血漫画 · 现场解说](styles/tennis-doubles.md) | 网球那版、双打高光、连贯跟球 |
 | 朋友出游、乐园、聚会等多人生活 Vlog | [可爱综艺风](styles/cute-variety.md) | 综艺风、可爱综艺、迪士尼那版 |
+| 单板滑雪、开板旅行及相关 YouTube 文案 | [单板 Vlog · 电影感日常](styles/snowboard-vlog.md) | 单板那版、开板恢复训练那版、电影感滑雪 Vlog |
 
 ## 选择规则
 
